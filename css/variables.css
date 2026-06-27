@@ -1,0 +1,34 @@
+:root {
+  --blue-50: #e8f4fc;
+  --blue-100: #cce9f8;
+  --blue-200: #a8d8f3;
+  --blue-300: #7ec4eb;
+  --blue-400: #5eb3e4;
+  --blue-500: #4a9fd4;
+  --blue-600: #3d8fc4;
+
+  --bg-app: #eef3f7;
+  --bg-card: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --text-link: #5eb3e4;
+
+  --green: #22c55e;
+  --green-bg: #dcfce7;
+  --green-text: #16a34a;
+
+  --badge-active-bg: #e0f2fe;
+  --badge-active-text: #0284c7;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+
+  --shadow-card: 0 2px 12px rgba(30, 41, 59, 0.06);
+  --shadow-soft: 0 4px 20px rgba(30, 41, 59, 0.08);
+
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --app-max-width: 430px;
+}

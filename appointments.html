@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Book Appointment — BabyBook+</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="status-bar">
+      <span>9:41 AM</span>
+      <div class="status-bar-icons">
+        <span>●●●</span>
+        <span>WiFi</span>
+        <span>🔋</span>
+      </div>
+    </div>
+
+    <header class="page-header-bar">
+      <h1>Book Appointment</h1>
+      <p>Schedule a pediatric checkup for Jane Dela Cruz</p>
+    </header>
+
+    <main class="page-scroll">
+      <article class="card">
+        <p class="section-title">December 2026</p>
+        <div class="calendar-grid" id="calendarGrid"></div>
+
+        <p class="section-title">Available Time Slots</p>
+        <div class="time-slots" id="timeSlots"></div>
+
+        <button type="button" class="btn btn-primary" id="bookBtn" style="margin-top:1.25rem">
+          Confirm Booking
+        </button>
+      </article>
+
+      <article class="checkup-card" style="margin-top:0.875rem">
+        <div class="checkup-top">
+          <span class="checkup-label">Location</span>
+        </div>
+        <div class="checkup-detail">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Children's Medical Center
+        </div>
+        <div class="checkup-detail">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+            <circle cx="12" cy="7" r="4"/>
+          </svg>
+          Dr. Angela Santos — Pediatrics
+        </div>
+      </article>
+    </main>
+
+    <nav class="bottom-nav" id="bottomNav"></nav>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    requireAuth();
+    initBottomNav("home");
+    initCalendar();
+  </script>
+</body>
+</html>

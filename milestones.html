@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Milestones — BabyBook+</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="status-bar">
+      <span>9:41 AM</span>
+      <div class="status-bar-icons"><span>●●●</span><span>WiFi</span><span>🔋</span></div>
+    </div>
+
+    <header class="page-header-bar">
+      <h1>Development Milestones</h1>
+      <p>Track Jane's growth achievements</p>
+    </header>
+
+    <main class="list-content">
+      <article class="card" id="milestoneProgress"></article>
+      <div id="milestonesList"></div>
+    </main>
+
+    <nav class="bottom-nav" id="bottomNav"></nav>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    requireAuth();
+    initBottomNav("milestones");
+    renderMilestones();
+  </script>
+</body>
+</html>
